@@ -4,7 +4,7 @@ A left-hand bound popup menu will appear after a set period of time (default = 4
 
 ## Components 
 ### Game Objects
-* **Hand Break Reminder**: A canvas that contains the menu panel, text, and buttons for the take a break popup screen. Can be found in Hierarchy of Coaching under: /'XR Origin (XR Rig) (1)'/'Camera Offset'/'Left Controller'
+* **Hand Break Reminder**: A canvas that contains the menu panel, text, and buttons for the take a break popup screen. Can be found in Hierarchy of the "Coaching" scene under: /'XR Origin (XR Rig) (1)'/'Camera Offset'/'Left Controller'
 
 * **Break Popup**: An empty game object that holds a script to manage the canvas
 
