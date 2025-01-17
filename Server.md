@@ -29,5 +29,13 @@ once the the port is open and the firewall has been disabled, any outside connec
 
 ## Server program
 
+Server program is coded in C# in order to allow for future integration with unity. 
 
+### Libraries
+* System
+* System.net
+* System.Net.Sockets
+* System.Text
+
+### Breakdown
 
