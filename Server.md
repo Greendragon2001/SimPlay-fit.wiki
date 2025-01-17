@@ -25,7 +25,7 @@ Rather than going through a router the server is directly connected to the modem
 * Outbound rules -> New Rule -> Select port -> Select TCP -> Input the desired port -> Allow the connection -> Select Domain, Private, Public -> Name the rule and finish
 * Repeat, but select UDP instead of TCP
 
-once the the port is open and the firewall has been disabled, any outside connection that attempts to communicate with server need only provide the public IP and the open port, from there the network will automatically forward the connection to the server.
+Once the the port is open and the firewall has been disabled, any outside connection that attempts to communicate with server need only provide the public IP and the open port, from there the network will automatically forward the connection to the server.
 
 ## Server program
 
@@ -37,5 +37,10 @@ Server program is coded in C# in order to allow for future integration with unit
 * System.Net.Sockets
 * System.Text
 
+### Tools/extensions
+* C# Dev Kit
+* NetStat
+
 ### Breakdown
+
 
