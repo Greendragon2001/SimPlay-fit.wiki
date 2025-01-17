@@ -1,10 +1,10 @@
-
-# Description
+# Take a Break Feature:
+## Description
 A left-hand bound popup menu will appear after a set period of time (default = 45 minutes) that encourages the player to take a break. The player can continue and reset the timer or quit the game by pressing the corresponding button on the popup menu. 
 
-# Components 
+## Components 
 ### Game Objects:
-* **Hand Break Reminder**: A canvas that contains the menu panel, text, and buttons for the take a break popup screen 
+* **Hand Break Reminder**: A canvas that contains the menu panel, text, and buttons for the take a break popup screen. Can be found in Hierarchy of Coaching under: /'XR Origin (XR Rig) (1)'/'Camera Offset'/'Left Controller'
 
 * **Break Popup**: An empty game object that holds a script to manage the canvas
 
