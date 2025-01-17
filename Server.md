@@ -21,6 +21,9 @@ Rather than going through a router the server is directly connected to the modem
 
 * Search windows defender firewall with advanced security
 * Inbound rules -> New Rule -> Select port -> Select TCP -> Input the desired port -> Allow the connection -> Select Domain, Private, Public -> Name the rule and finish
+* Repeat, but select UDP instead of TCP
+* Outbound rules -> New Rule -> Select port -> Select TCP -> Input the desired port -> Allow the connection -> Select Domain, Private, Public -> Name the rule and finish
+* Repeat, but select UDP instead of TCP
 
 
 
