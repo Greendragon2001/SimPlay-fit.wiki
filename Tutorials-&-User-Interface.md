@@ -17,3 +17,8 @@
 - Hand tracking with gloves is implemented in the gloves being made, so after gloves are made it will be implemented shortly after
 ### Testing
 - Creating the gloves to work with the controllers works well, in the process of creating how targets
+# How it's made
+## Mixamo
+Used for finding basic workout functionalities as well as a few models
+## Unity: UMA
+Used for creating a mascot coach for players to use while playing the game
