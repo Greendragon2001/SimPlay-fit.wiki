@@ -12,3 +12,12 @@ Storage - 4 x 1 TB physical disk
 > Raid 5 configuration 3 TB virtual Disk, 1TB redundancy
 
 Network - 2 x 1Gb Lan (2 separate/simultaneous networks)
+
+OS - Windows server version 2016
+
+## Network configuration
+
+Rather than going through a router the server is directly connected to the modems network. This still gives the server a local IP address, but it allows us to add Port rules under the server's local IP address. There are 65535 ports accessible to the network, many of which are unused, we are currently using port 27017. Once the port rule is enabled, the firewall must be configured in order to allow traffic through the port. Windows server OS by default uses windows firewall, to modify the current rules:
+
+* search windows defender firewall with advanced security
+
