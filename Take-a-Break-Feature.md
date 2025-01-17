@@ -11,4 +11,4 @@ A left-hand bound popup menu will appear after a set period of time (default = 4
 ### Scripts:
 * **Quit_Game**: Quits the game when the quit button is pressed.
 
-* **Break_popup**: Manages the appearance and disappearance of the “take a break” screen. Uses coroutines to set an initial timer that the screen appears after and then resets the timer if the player chooses to continue 
+* **Break_popup**: Manages the appearance and disappearance of the “take a break” screen. Uses coroutines to set an initial timer that the screen appears after and then resets the timer if the player chooses to continue. Attached to the **Break Popup** game object. 
