@@ -42,5 +42,26 @@ Server program is coded in C# in order to allow for future integration with unit
 * NetStat
 
 ### Breakdown
-when initialized the server creates an instance of the TCPListener class (listens for an accepts connection requests), and waits for a connection. Once a connection request is made, an instance of the TCPClient class is created and the client's data stream is collected. The information from the client is parsed/decoded, the message from the client is displayed and a response is sent to the data stream. If the client sends "end" the connection is terminated.
+When initialized the server creates an instance of the TCPListener class (listens for an accepts connection requests), and waits for a connection. Once a connection request is made, an instance of the TCPClient class is created and the client's data stream is collected. The information from the client is parsed/decoded, the message from the client is displayed and a response is sent to the data stream. If the client sends "end" the connection is terminated.
+
+### Usage
+To run the Server, navigate to the server program location in the terminal, and enter the command: "dotnet run"
+
+## Client program
+
+### Libraries
+* System
+* System.Net.Sockets
+* System.Text
+
+### Tools/extensions
+* C# Dev Kit
+* NetStat
+
+### Breakdown
+The client operates in a similar manner to the server, however instead of waiting to receive a connection, the client program makes the connection request. takes in user input, encodes into UTC-8 character stream, and passes along the message to the server for it to output.
+
+### Usage
+To run the Client, navigate to the client program location in the terminal, and enter the command: "dotnet run"
+> Must run the server program first or no connection will be found
 
