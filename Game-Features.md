@@ -1,3 +1,33 @@
+# Workout Selection:
+## Description
+
+
+## AI Workout Selection
+
+
+## Manual Workout Selection
+
+
+## Playlist Creation
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Take a Break:
 ## Description
 A left-hand bound popup menu will appear after a set period of time (default = 45 minutes) that encourages the player to take a break. The player can continue and reset the timer or quit the game by pressing the corresponding button on the popup menu. 
