@@ -29,23 +29,23 @@ Once the the port is open and the firewall has been disabled, any outside connec
 
 ## Server program
 
-Server program is coded in C# in order to allow for future integration with unity. 
+Server program is coded in python this is possible because communication between the client and the server is done via JSON 
 
 ### Libraries
-* System
-* System.net
-* System.Net.Sockets
-* System.Text
-
-### Tools/extensions
-* C# Dev Kit
-* NetStat
+* Flask
 
 ### Breakdown
-When initialized the server creates an instance of the TCPListener class (listens for an accepts connection requests), and waits for a connection. Once a connection request is made, an instance of the TCPClient class is created and the client's data stream is collected. The information from the client is parsed/decoded, the message from the client is displayed and a response is sent to the data stream. If the client sends "end" the connection is terminated.
+When the server program is run, it listens for traffic over port 3000. The program has several API endpoints, and depending on the request the program will run a particular endpoint to communicate with the mongoDB.
+
+### Endpoints
+/login - checks the database for an existing unity authentoken. if found it returns the username/display name and the user settings
+/Stats - if singed in, returns the statistics for a given authentoken
+/Saved - returns saved workout list
+/Generate - returns a generated workout list
 
 ### Usage
-To run the Server, navigate to the server program location in the terminal, and enter the command: "dotnet run"
+To run the Server, navigate to the server program location in the terminal, and enter the command: "python api.py"
+API endpoints are located at http://"public_ip":3000/endpoint
 
 ## Client program
 
@@ -53,15 +53,15 @@ To run the Server, navigate to the server program location in the terminal, and 
 * System
 * System.Net.Sockets
 * System.Text
+* Unity System
+* Unity web request
 
 ### Tools/extensions
 * C# Dev Kit
 * NetStat
 
 ### Breakdown
-The client operates in a similar manner to the server, however instead of waiting to receive a connection, the client program makes the connection request. takes in user input, encodes into UTC-8 character stream, and passes along the message to the server for it to output.
+The client program is attached to an empty object. The first thing it checks is if the user is logged in, if not, it uses unity services to log the user in/generate a user Authentoken. That token is then packaged into a unity web request in a JSON format. and sent to the APIURL. It waits for a response and parses the desired data.
 
-### Usage
-To run the Client, navigate to the client program location in the terminal, and enter the command: "dotnet run"
-> Must run the server program first or no connection will be found
+
 
