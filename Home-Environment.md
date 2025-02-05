@@ -6,3 +6,10 @@ The punching bags are used to redirect to different environments or menus by pun
 The light sources were made using blender to make the base model and the cone light source in unity. 
 ## Boxing Ring
 The boxing ring is made using different 3D objects in unity. It is a mix of cylinders and a square for the mat.
+##SceneSwitch
+This code allows an object to switch scenes by colliding with an object that has the tag "Player" after a delay
+<if (collision.gameObject.CompareTag("Player"))>
+Above checks if what comes in contact is tagged player
+
+<SceneManager.LoadScene(SceneName);>
+Above changes the scene to SceneName
