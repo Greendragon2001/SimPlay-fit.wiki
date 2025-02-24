@@ -11,12 +11,15 @@
 * * Jumping Jacks
 * * Squats
 - Models will give users an idea on how to do workouts provided, as well as the expected moves when certain targets show up in our boxing simulator.
-# Visuals
-## Boxing Simulation
-- Created a boxing mode that has objects coming toward the user
-- Created starter gloves that players can see in game
-- Created targets for player to hit where players can throw different punches depending on the angles/height of the targets.
-- Currently the targets come in a straight path toward the user.
+## Scripts
+### Coach
+Assigns the workouts to the model in the order given by the user
+### Scene
+Transfers the workout data between scenes
+### WorkoutPlan
+Keeps workout data like: current workout, countdown timer, current workout timer
+### Workout UI
+Gives users visual for their workout data.
 ### Testing
 - Time being taken away from testing program due to long compiling times
 # How it's made
