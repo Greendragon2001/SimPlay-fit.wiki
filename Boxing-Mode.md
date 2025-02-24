@@ -7,13 +7,13 @@ Allows objects to move toward player, developer is able to control the speed of 
 Allows the developer to track the items hit, destroyed, and missed by players.
 ## RagdollEffects
 Allows objects to ragdoll when/if they are hit 
-##Score Manager
+## PunchForce
+Calculated the velocity of punches based on the speed the hand it going to and applies that much force to the punched objects.
+## Score Manager
 Allows users to track the accuracy of hits.
 ## UI Manager
 Allows users to see their data of hit, missed items.
-##CalculatedArc
+## CalculatedArc
 Allows objects to pass through player no mater the arc height.
-#Item destroyer
+## Item destroyer
 Tracks if items were destroyed before or after players hit them to determine what counts as a hit or miss.
-#PunchForce
-Calculated the velocity of punches based on the speed the hand it going to and applies that much force to the punched objects.
