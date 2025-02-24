@@ -15,3 +15,5 @@ Allows users to see their data of hit, missed items.
 Allows objects to pass through player no mater the arc height.
 #Item destroyer
 Tracks if items were destroyed before or after players hit them to determine what counts as a hit or miss.
+#PunchForce
+Calculated the velocity of punches based on the speed the hand it going to and applies that much force to the punched objects.
