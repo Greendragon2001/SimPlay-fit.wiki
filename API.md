@@ -24,43 +24,6 @@ Receives an instance of the workoutlist class and a user authtoken, and accesses
 ## login
 Receives a user authtoken, and accesses the related document in the users DB, and the settings DB. If the user document is found, it will return the username, and an instance of the setting class.
 
-`using System.Collections;`
-`using UnityEngine;`
-`using UnityEngine.Networking;`
-
-`public class APIlogin : MonoBehaviour`
-`{`
-    `private string baseURL = "http://your-server-ip:your-port";`
-    `private string authToken = "test"; // Replace with actual token`
-
-    `void Start()`
-    `{`
-        `StartCoroutine(Login());`
-    `}`
-
-    `IEnumerator Login()`
-    `{`
-        `string url = baseURL + "/login";`
-        `string jsonData = "{\"Token\": \"" + authToken + "\"}";`
-
-        `UnityWebRequest request = new UnityWebRequest(url, "GET");`
-        `byte[] bodyRaw = System.Text.Encoding.UTF8.GetBytes(jsonData);`
-        `request.uploadHandler = new UploadHandlerRaw(bodyRaw);`
-        `request.downloadHandler = new DownloadHandlerBuffer();`
-        `request.SetRequestHeader("Content-Type", "application/json");`
-
-        `yield return request.SendWebRequest();`
-
-        `if (request.result == UnityWebRequest.Result.Success)`
-        `{`
-            `Debug.Log("Login Success: " + request.downloadHandler.text);`
-        `}`
-        `else`
-        `{`
-            `Debug.LogError("Login Failed: " + request.error);`
-        `}`
-    `}`
-`}`
 
 
 ## Workout Generation - generate_workout
