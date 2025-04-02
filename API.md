@@ -19,7 +19,7 @@ Receives an instance of the settings class and a user authtoken, and accesses th
 
 ## get_stats
 Receives the user Authtoken, and accesses the related document in the stats DB. if a user is found, returns an object of the stats class. Stats class is comprised of calories burned, favorite workout, time spent working out, number of workouts. 
-![image](https://github.com/user-attachments/assets/9928ad61-4099-49ac-b928-1540ea042f76)
+![image](https://github.com/user-attachments/assets/d4361e1f-5a90-4ef8-9448-5f55d7100e5a)
 
 
 ## update_stats
