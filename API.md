@@ -19,23 +19,25 @@ Receives an instance of the settings class and a user authtoken, and accesses th
 
 ## get_stats
 Receives the user Authtoken, and accesses the related document in the stats DB. if a user is found, returns an object of the stats class. Stats class is comprised of calories burned, favorite workout, time spent working out, number of workouts. 
+![image](https://github.com/user-attachments/assets/9928ad61-4099-49ac-b928-1540ea042f76)
+
 
 ## update_stats
 Receives an instance of the stats class and a user authtoken, and accesses the related document in the stats DB. If the user document is found, it updates the values held by the object, and returns code 200.
 
 ## get_workout_list:
 Receives the user Authtoken, and accesses the related document in the saved_workouts DB. if a user is found, returns an object of the workoutlist class. Workoutlist class is comprised of an array of workout objects, each workout object is comprised of 5 workouts.
-![image](https://github.com/user-attachments/assets/9271ea7e-631f-4789-842f-7bdabbdf956f)
+
 
 
 ## save_workout_list
 Receives an instance of the workoutlist class and a user authtoken, and accesses the related document in the saved_workouts DB. If the user document is found, it updates the values held by the object, and returns code 200.
-![image](https://github.com/user-attachments/assets/9b091cdb-3a03-403a-9b9d-92c08aba34b1)
+
 
 
 ## login
 Receives a user authtoken, and accesses the related document in the users DB, and the settings DB. If the user document is found, it will return the username, and an instance of the setting class.
-![image](https://github.com/user-attachments/assets/5b9d905d-8343-440b-82a6-9daa67004d46)
+![image](https://github.com/user-attachments/assets/d82d017c-c571-4882-a6a7-6b5a3fbf52f2)
 
 
 ## Workout Generation - generate_workout
