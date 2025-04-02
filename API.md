@@ -6,6 +6,10 @@ Unity's UnityWebRequest operates asynchronously with IEnumerator, so you typical
 to grab auth tokens:
 ![image](https://github.com/user-attachments/assets/8cb3db9b-25f8-47af-a056-6345a7c19628)
 
+## response classes:
+### response:
+![image](https://github.com/user-attachments/assets/6eb0be8a-8a7a-442d-8731-08166b1ae40a)
+
 
 ## get_settings
 Receives the user Authtoken, and accesses the related document in the settings DB, if a user is found, returns an object of the settings class. Settings class is comprised of Sound, interface, controls, and graphics.
