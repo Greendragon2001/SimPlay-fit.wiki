@@ -31,7 +31,7 @@ Receives an instance of the workoutlist class and a user authtoken, and accesses
 
 ## login
 Receives a user authtoken, and accesses the related document in the users DB, and the settings DB. If the user document is found, it will return the username, and an instance of the setting class.
-![image](https://github.com/user-attachments/assets/483dc628-8880-4701-a06e-baf69fa15a36)
+![image](https://github.com/user-attachments/assets/5b9d905d-8343-440b-82a6-9daa67004d46)
 
 
 ## Workout Generation - generate_workout
