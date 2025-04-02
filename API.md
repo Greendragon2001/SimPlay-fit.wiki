@@ -23,7 +23,8 @@ Receives an instance of the workoutlist class and a user authtoken, and accesses
 
 ## login
 Receives a user authtoken, and accesses the related document in the users DB, and the settings DB. If the user document is found, it will return the username, and an instance of the setting class.
-`using System.Collections;
+`
+using System.Collections;
 using UnityEngine;
 using UnityEngine.Networking;
 
